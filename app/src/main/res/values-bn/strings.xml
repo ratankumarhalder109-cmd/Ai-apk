@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AI Yesmin AI</string>
+    <string name="tagline_splash">আপনার স্মার্ট এআই অ্যাসিস্ট্যান্ট</string>
+    <string name="tagline_brand">চ্যাট • তৈরি • এডিট • এক্সপ্লোর</string>
+    <string name="cta_primary">চ্যাট শুরু করুন</string>
+    <string name="cta_secondary">এআই টুলস দেখুন</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AI Yesmin AI</string>
+    <string name="tagline_splash">Your Smart AI Assistant</string>
+    <string name="tagline_brand">Chat • Create • Edit • Explore</string>
+    <string name="cta_primary">Start Chatting</string>
+    <string name="cta_secondary">Explore AI Tools</string>
+    <string name="err_gemini_unavailable">Sir, Gemini se response nahi aa raha.</string>
+    <string name="err_elevenlabs_unavailable">Sir, voice service temporarily unavailable hai.</string>
+    <string name="err_mic_permission">Microphone permission required hai.</string>
+    <string name="err_no_internet">Internet connection check kijiye.</string>
+</resources>

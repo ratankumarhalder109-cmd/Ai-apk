@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.YESMIN.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#050917</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.YESMIN</item>
+    </style>
+
+    <style name="Theme.YESMIN" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#050917</item>
+        <item name="android:navigationBarColor">#050917</item>
+        <item name="android:windowBackground">#050917</item>
+    </style>
+</resources>
